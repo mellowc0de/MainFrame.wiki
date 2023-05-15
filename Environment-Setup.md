@@ -11,7 +11,7 @@ _Follow the instructions here to start an environment for this repository. At an
 ## Introduction
 A Python virtual environment is a self-contained directory that houses a specific Python installation along with its packages and dependencies. It allows you to create an isolated environment for each project, preventing conflicts between different project requirements. Virtualenv is a widely used tool for creating and managing Python virtual environments. This guide will walk you through the process of setting up and running a Python virtual environment using virtualenv.
 
-
+<br/><br/>
 
 ## Prerequisites
 Before you start, ensure that you have the following prerequisites installed:
@@ -19,7 +19,7 @@ Before you start, ensure that you have the following prerequisites installed:
 * `Python`: Make sure you have Python installed on your system. You can download and install Python from the [Python official website](https://www.python.org/downloads/) if it's not already installed.
 * `Pip`: Pip is a package management system used to install and manage Python packages. Check if Pip is installed by running pip --version in your terminal or command prompt. If not installed, refer to the [Pip installation guide](https://pip.pypa.io/en/stable/installing/) to install Pip.
 
-
+<br/><br/>
 
 ## Installation
 To install Virtualenv, follow these steps:
@@ -28,6 +28,7 @@ To install Virtualenv, follow these steps:
 2. Run the following command to install virtualenv using Pip:
    > `pip install virtualenv`
 
+<br/><br/>
 
 ## Creating a Virtual Environment
 To create a Python virtual environment using Virtualenv, perform the following steps:
@@ -39,3 +40,5 @@ To create a Python virtual environment using Virtualenv, perform the following s
 3. Run the following command to create a virtual environment:
     > `virtualenv mainframe_env`
 4. Virtualenv will create a new directory with the specified name (e.g., `mainframe_env`) in your current directory. This directory will contain the isolated Python environment.
+
+<br/><br/>
