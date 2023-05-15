@@ -6,6 +6,8 @@ _Follow the instructions here to start an environment for this repository. At an
 | 1.1  | Prerequesites  | [Prereq](#Prerequesites)  |
 | 1.2  | Installation  | [Install](#Installation)  |
 | 1.3  | Creating a Virtual Environment  | [Create](#Creating-a-Virtual-Environment)  |
+| 1.4  | Activating the Virtual Environment  | [Activate](#Activating-the-Virtual-Environment)  |
+| 1.5  | Deactivating the Virtual Environment  | [Deactivate](#Deactivating-the-Virtual-Environment)  |
 
 
 ## Introduction
