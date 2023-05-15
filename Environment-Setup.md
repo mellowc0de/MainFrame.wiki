@@ -4,6 +4,8 @@ _Follow the instructions here to start an environment for this repository. At an
 |---|---|---|
 | 1.0  | Introduction  | [Intro](Introduction)  |
 | 1.1  | Prerequesites  | [Prereq](Prerequesites)  |
+| 1.2  | Installation  | [Install](Install)  |
+| 1.3  | Creating a Virtual Environment  | [Create](Creating-a-Virtual-Environment)  |
 
 
 ## Introduction
@@ -15,3 +17,23 @@ Before you start, ensure that you have the following prerequisites installed:
 
 * Python: Make sure you have Python installed on your system. You can download and install Python from the [Python official website](https://www.python.org/downloads/) if it's not already installed.
 * Pip: Pip is a package management system used to install and manage Python packages. Check if Pip is installed by running pip --version in your terminal or command prompt. If not installed, refer to the [Pip installation guide](https://pip.pypa.io/en/stable/installing/) to install Pip.
+
+
+
+## Installation
+To install Virtualenv, follow these steps:
+
+1. Open your terminal or command prompt.
+2. Run the following command to install virtualenv using Pip:
+   > `pip install virtualenv`
+
+
+## Creating a Virtual Environment
+To create a Python virtual environment using Virtualenv, perform the following steps:
+
+1. Open your terminal or command prompt.
+
+2. Navigate to the directory where you want to create the virtual environment. For example, to create it in your project folder, use the cd command: <br/>
+    > `cd /path/to/project/folder`
+3. Run the following command to create a virtual environment:
+    > `virtualenv mainframe_env`
