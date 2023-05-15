@@ -42,3 +42,26 @@ To create a Python virtual environment using Virtualenv, perform the following s
 4. Virtualenv will create a new directory with the specified name (e.g., `mainframe_env`) in your current directory. This directory will contain the isolated Python environment.
 
 <br/><br/>
+
+## Activating the Virtual Environment
+To activate the virtual environment, follow these steps:
+
+### Linux / macOS
+1. Open your terminal.
+2. Navigate to the directory where your virtual environment is located.
+3. Run the following command to activate the virtual environment:
+    > `source mainframe_env/bin/activate`
+
+### Windows
+1. Open the command prompt.
+2. Navigate to the directory where your virtual environment is located.
+3. Run the following command to activate the virtual environment
+    > `mainframe_env\Scripts\activate`
+
+Once activated, you will notice the virtual environment's name appearing in your terminal or command prompt prompt, indicating that you are now working within the virtual environment.
+
+<br /><br />
+
+## Deactivating the Virtual Environment
+To deactivate the virtual environment and return to your system's global Python environment, use the following command: <br />
+  > `deactivate` 
