@@ -5,7 +5,7 @@ _Follow the instructions here to start an environment for this repository. At an
 | 1.0  | Introduction  | [Intro](#Introduction)  |
 | 1.1  | Prerequesites  | [Prereq](#Prerequesites)  |
 | 1.2  | Installation  | [Install](#Installation)  |
-| 1.3  | Creating a Virtual Environment  | [Create](Creating-a-Virtual-Environment)  |
+| 1.3  | Creating a Virtual Environment  | [Create](#Creating-a-Virtual-Environment)  |
 
 
 ## Introduction
