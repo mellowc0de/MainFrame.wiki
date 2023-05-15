@@ -4,7 +4,7 @@ _Follow the instructions here to start an environment for this repository. At an
 |---|---|---|
 | 1.0  | Introduction  | [Intro](Introduction)  |
 | 1.1  | Prerequesites  | [Prereq](Prerequesites)  |
-| 1.2  | Installation  | [Install](Install)  |
+| 1.2  | Installation  | [Install](Installation)  |
 | 1.3  | Creating a Virtual Environment  | [Create](Creating-a-Virtual-Environment)  |
 
 
@@ -15,8 +15,8 @@ A Python virtual environment is a self-contained directory that houses a specifi
 ## Prerequisites
 Before you start, ensure that you have the following prerequisites installed:
 
-* Python: Make sure you have Python installed on your system. You can download and install Python from the [Python official website](https://www.python.org/downloads/) if it's not already installed.
-* Pip: Pip is a package management system used to install and manage Python packages. Check if Pip is installed by running pip --version in your terminal or command prompt. If not installed, refer to the [Pip installation guide](https://pip.pypa.io/en/stable/installing/) to install Pip.
+* `Python`: Make sure you have Python installed on your system. You can download and install Python from the [Python official website](https://www.python.org/downloads/) if it's not already installed.
+* `Pip`: Pip is a package management system used to install and manage Python packages. Check if Pip is installed by running pip --version in your terminal or command prompt. If not installed, refer to the [Pip installation guide](https://pip.pypa.io/en/stable/installing/) to install Pip.
 
 
 
@@ -37,3 +37,4 @@ To create a Python virtual environment using Virtualenv, perform the following s
     > `cd /path/to/project/folder`
 3. Run the following command to create a virtual environment:
     > `virtualenv mainframe_env`
+4. Virtualenv will create a new directory with the specified name (e.g., `mainframe_env`) in your current directory. This directory will contain the isolated Python environment.
